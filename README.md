@@ -1,16 +1,46 @@
-## Hi there 👋
+```
+        *
+       /|\
+      / | \
+     /  |  \
+    / * | * \
+   /    |    \
+  /  *  |  *  \
+ /    * | *    \
+/___*___|___*___\
+       |||
+       |||
+      /|||\
+```
 
-<!--
-**Biny17/Biny17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Tristan
 
-Here are some ideas to get you started:
+Backend developer with a taste for maths, low-level systems, and growing things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Skills
+
+| Domain | Tools |
+|---|---|
+| Backend | Go |
+| Databases | SQL, query optimization |
+| Formal maths | Lean4 — linear algebra, number theory, calculus, geometry |
+| Scripting & ML | Python |
+| Game dev | C# / Unity3D |
+| Systems | C, Unix, Docker, command line |
+
+---
+
+### Projects
+
+- **[DragonWar](https://github.com/Biny17/DragonWar_Code)** — a game built in Unity3D
+- **[miniRT](https://github.com/Anicet78/miniRT)** — a mini raytracer written in C
+- **Arboria** — website for a CSR initiative planting trees in Guinea *(in progress)*
+
+---
+
+### Currently learning
+
+- PyTorch for deep learning
+- Calculus through James Stewart's textbook
